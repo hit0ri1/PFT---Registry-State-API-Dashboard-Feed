@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/pft/registry-state-feed/current-registry.schema.json",
+  "title": "CurrentRegistry",
+  "type": "object",
+  "required": ["generated_at", "projection_version", "source_counts", "validators"],
+  "additionalProperties": false,
+  "properties": {
+    "generated_at": { "type": "string", "format": "date-time" },
+    "projection_version": { "type": "string" },
+    "source_counts": {
+      "type": "object",
+      "required": ["decision_events", "review_events", "validators"],
+      "properties": {
+        "decision_events": { "type": "integer", "minimum": 0 },
+        "review_events": { "type": "integer", "minimum": 0 },
+        "validators": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "validators": {
+      "type": "array",
+      "items": { "$ref": "validator_record.schema.json" }
+    }
+  }
+}

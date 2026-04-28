@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/pft/registry-state-feed/dashboard-row.schema.json",
+  "title": "DashboardRow",
+  "type": "object",
+  "required": [
+    "validator_id",
+    "status",
+    "decision",
+    "needs_operator",
+    "queue_reason",
+    "open_appeal",
+    "authorized_override",
+    "missing_evidence",
+    "operator_action_flags"
+  ],
+  "properties": {
+    "validator_id": { "type": "string" },
+    "status": { "type": "string" },
+    "decision": { "type": "string" },
+    "needs_operator": { "type": "boolean" },
+    "queue_reason": { "type": ["string", "null"] },
+    "open_appeal": { "type": "boolean" },
+    "authorized_override": { "type": "boolean" },
+    "missing_evidence": { "type": "boolean" },
+    "operator_action_flags": { "type": "array", "items": { "type": "string" } }
+  }
+}

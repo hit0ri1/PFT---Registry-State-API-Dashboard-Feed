@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/pft/registry-state-feed/validator-record.schema.json",
+  "title": "ValidatorApiRecord",
+  "type": "object",
+  "required": [
+    "validator_id",
+    "active_status",
+    "latest_decision",
+    "evidence_refs",
+    "open_appeal",
+    "authorized_override",
+    "probation_expires_at",
+    "operator_action_flags",
+    "state_flags",
+    "reason_codes",
+    "source_event_counts"
+  ],
+  "properties": {
+    "validator_id": { "type": "string" },
+    "active_status": {
+      "type": "string",
+      "enum": ["active", "watchlist", "probation", "manual_review", "inactive", "invalid_state"]
+    },
+    "latest_decision": {
+      "type": "object",
+      "required": ["event_id", "decision", "occurred_at", "reason_codes"],
+      "properties": {
+        "event_id": { "type": ["string", "null"] },
+        "decision": { "type": "string" },
+        "occurred_at": { "type": ["string", "null"], "format": "date-time" },
+        "reason_codes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "evidence_refs": { "type": "array", "items": { "type": "string" } },
+    "open_appeal": { "type": ["object", "null"] },
+    "authorized_override": { "type": ["object", "null"] },
+    "probation_expires_at": { "type": ["string", "null"], "format": "date-time" },
+    "operator_action_flags": { "type": "array", "items": { "type": "string" } },
+    "state_flags": { "type": "array", "items": { "type": "string" } },
+    "reason_codes": { "type": "array", "items": { "type": "string" } },
+    "source_event_counts": {
+      "type": "object",
+      "required": ["decision_events", "review_events"],
+      "properties": {
+        "decision_events": { "type": "integer", "minimum": 0 },
+        "review_events": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

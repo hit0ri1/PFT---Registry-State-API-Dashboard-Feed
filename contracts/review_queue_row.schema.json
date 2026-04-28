@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/pft/registry-state-feed/review-queue-row.schema.json",
+  "title": "ReviewQueueRow",
+  "type": "object",
+  "required": [
+    "validator_id",
+    "queue_reason",
+    "priority",
+    "active_status",
+    "latest_decision",
+    "latest_decision_event_id",
+    "operator_action_flags",
+    "reason_codes"
+  ],
+  "properties": {
+    "validator_id": { "type": "string" },
+    "queue_reason": {
+      "type": "string",
+      "enum": [
+        "invalid_state",
+        "conflict",
+        "missing_evidence",
+        "open_appeal",
+        "authorized_override",
+        "probation_expired"
+      ]
+    },
+    "priority": { "type": "integer", "minimum": 1 },
+    "active_status": { "type": "string" },
+    "latest_decision": { "type": "string" },
+    "latest_decision_event_id": { "type": ["string", "null"] },
+    "operator_action_flags": { "type": "array", "items": { "type": "string" } },
+    "reason_codes": { "type": "array", "items": { "type": "string" } }
+  }
+}

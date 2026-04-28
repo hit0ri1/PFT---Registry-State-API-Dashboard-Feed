@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/pft/registry-state-feed/review-event.schema.json",
+  "title": "ReviewEvent",
+  "type": "object",
+  "required": [
+    "event_id",
+    "validator_id",
+    "occurred_at",
+    "review_type",
+    "state",
+    "target_decision_event_id",
+    "reason_codes",
+    "evidence_refs"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "event_id": { "type": "string", "minLength": 1 },
+    "validator_id": { "type": "string", "minLength": 1 },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "review_type": { "type": "string", "enum": ["appeal", "override"] },
+    "state": { "type": "string", "enum": ["open", "closed", "authorized", "denied"] },
+    "target_decision_event_id": { "type": "string", "minLength": 1 },
+    "reason_codes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "authorized_actions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true,
+      "default": []
+    },
+    "expires_at": { "type": ["string", "null"], "format": "date-time" }
+  }
+}

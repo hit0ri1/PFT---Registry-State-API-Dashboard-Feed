@@ -1,0 +1,90 @@
+[
+  {
+    "active_status": "active",
+    "latest_decision": "maintain",
+    "latest_decision_event_id": "dec-008",
+    "operator_action_flags": [
+      "manual_registry_review",
+      "review_appeal"
+    ],
+    "priority": 10,
+    "queue_reason": "invalid_state",
+    "reason_codes": [
+      "REVIEW_TARGET_CHECK",
+      "UNKNOWN_TARGET_DECISION",
+      "invalid_review_target",
+      "open_appeal"
+    ],
+    "validator_id": "val-invalid-review-001"
+  },
+  {
+    "active_status": "inactive",
+    "latest_decision": "suspend",
+    "latest_decision_event_id": "dec-007b",
+    "operator_action_flags": [
+      "manual_registry_review"
+    ],
+    "priority": 20,
+    "queue_reason": "conflict",
+    "reason_codes": [
+      "LEDGER_REPLAY_B",
+      "CONFLICTING_DECISIONS_SAME_TIMESTAMP"
+    ],
+    "validator_id": "val-conflict-001"
+  },
+  {
+    "active_status": "manual_review",
+    "latest_decision": "manual_review",
+    "latest_decision_event_id": "dec-006",
+    "operator_action_flags": [
+      "attach_evidence",
+      "request_missing_evidence"
+    ],
+    "priority": 30,
+    "queue_reason": "missing_evidence",
+    "reason_codes": [
+      "EVIDENCE_REQUIRED",
+      "MANUAL_REVIEW_REQUESTED",
+      "missing_evidence"
+    ],
+    "validator_id": "val-manual-missing-001"
+  },
+  {
+    "active_status": "watchlist",
+    "latest_decision": "watchlist",
+    "latest_decision_event_id": "dec-004",
+    "operator_action_flags": [
+      "monitor_next_epoch",
+      "review_appeal"
+    ],
+    "priority": 40,
+    "queue_reason": "open_appeal",
+    "reason_codes": [
+      "LATENCY_VARIANCE",
+      "PEER_REVIEW_REQUESTED",
+      "APPEAL_OPEN",
+      "OPERATOR_EVIDENCE_PENDING",
+      "open_appeal"
+    ],
+    "validator_id": "val-watchlist-appeal-001"
+  },
+  {
+    "active_status": "probation",
+    "latest_decision": "probation",
+    "latest_decision_event_id": "dec-005",
+    "operator_action_flags": [
+      "apply_override_review",
+      "schedule_followup_review"
+    ],
+    "priority": 50,
+    "queue_reason": "authorized_override",
+    "reason_codes": [
+      "MISSED_CHECKPOINT_WINDOW",
+      "PROBATION_REQUIRED",
+      "OVERRIDE_AUTHORIZED",
+      "REGIONAL_OUTAGE_ACCEPTED",
+      "authorized_override"
+    ],
+    "validator_id": "val-probation-override-001"
+  }
+]

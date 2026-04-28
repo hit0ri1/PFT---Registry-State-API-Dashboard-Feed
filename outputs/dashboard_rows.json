@@ -1,0 +1,95 @@
+[
+  {
+    "authorized_override": false,
+    "decision": "suspend",
+    "missing_evidence": false,
+    "needs_operator": true,
+    "open_appeal": false,
+    "operator_action_flags": [
+      "manual_registry_review"
+    ],
+    "queue_reason": "conflict",
+    "status": "inactive",
+    "validator_id": "val-conflict-001"
+  },
+  {
+    "authorized_override": false,
+    "decision": "maintain",
+    "missing_evidence": false,
+    "needs_operator": true,
+    "open_appeal": true,
+    "operator_action_flags": [
+      "manual_registry_review",
+      "review_appeal"
+    ],
+    "queue_reason": "invalid_state",
+    "status": "active",
+    "validator_id": "val-invalid-review-001"
+  },
+  {
+    "authorized_override": false,
+    "decision": "maintain",
+    "missing_evidence": false,
+    "needs_operator": false,
+    "open_appeal": false,
+    "operator_action_flags": [],
+    "queue_reason": null,
+    "status": "active",
+    "validator_id": "val-maintain-001"
+  },
+  {
+    "authorized_override": false,
+    "decision": "manual_review",
+    "missing_evidence": true,
+    "needs_operator": true,
+    "open_appeal": false,
+    "operator_action_flags": [
+      "attach_evidence",
+      "request_missing_evidence"
+    ],
+    "queue_reason": "missing_evidence",
+    "status": "manual_review",
+    "validator_id": "val-manual-missing-001"
+  },
+  {
+    "authorized_override": true,
+    "decision": "probation",
+    "missing_evidence": false,
+    "needs_operator": true,
+    "open_appeal": false,
+    "operator_action_flags": [
+      "apply_override_review",
+      "schedule_followup_review"
+    ],
+    "queue_reason": "authorized_override",
+    "status": "probation",
+    "validator_id": "val-probation-override-001"
+  },
+  {
+    "authorized_override": false,
+    "decision": "promote",
+    "missing_evidence": false,
+    "needs_operator": false,
+    "open_appeal": false,
+    "operator_action_flags": [
+      "publish_registry_update"
+    ],
+    "queue_reason": null,
+    "status": "active",
+    "validator_id": "val-promote-001"
+  },
+  {
+    "authorized_override": false,
+    "decision": "watchlist",
+    "missing_evidence": false,
+    "needs_operator": true,
+    "open_appeal": true,
+    "operator_action_flags": [
+      "monitor_next_epoch",
+      "review_appeal"
+    ],
+    "queue_reason": "open_appeal",
+    "status": "watchlist",
+    "validator_id": "val-watchlist-appeal-001"
+  }
+]

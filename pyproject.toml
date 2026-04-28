@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pft-registry-state-api-dashboard-feed"
+version = "0.1.0"
+description = "Project validator decision-ledger events into registry API snapshots and dashboard rows."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "PFT" }]
+
+[project.scripts]
+registry-state-feed = "registry_state_feed.projector:main"

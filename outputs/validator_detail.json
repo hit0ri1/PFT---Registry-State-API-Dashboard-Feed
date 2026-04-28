@@ -1,0 +1,276 @@
+{
+  "val-conflict-001": {
+    "active_status": "inactive",
+    "authorized_override": null,
+    "evidence_refs": [
+      "ipfs://bafy-conflict-b"
+    ],
+    "latest_decision": {
+      "decision": "suspend",
+      "event_id": "dec-007b",
+      "occurred_at": "2026-04-27T12:00:00Z",
+      "reason_codes": [
+        "LEDGER_REPLAY_B"
+      ]
+    },
+    "open_appeal": null,
+    "operator_action_flags": [
+      "manual_registry_review"
+    ],
+    "probation_expires_at": null,
+    "reason_codes": [
+      "LEDGER_REPLAY_B",
+      "CONFLICTING_DECISIONS_SAME_TIMESTAMP"
+    ],
+    "source_event_counts": {
+      "decision_events": 2,
+      "review_events": 0
+    },
+    "state_flags": [
+      "CONFLICTING_DECISIONS_SAME_TIMESTAMP"
+    ],
+    "validator_id": "val-conflict-001"
+  },
+  "val-invalid-review-001": {
+    "active_status": "active",
+    "authorized_override": null,
+    "evidence_refs": [
+      "ipfs://bafy-invalid-review-base"
+    ],
+    "latest_decision": {
+      "decision": "maintain",
+      "event_id": "dec-008",
+      "occurred_at": "2026-04-26T15:00:00Z",
+      "reason_codes": [
+        "REVIEW_TARGET_CHECK"
+      ]
+    },
+    "open_appeal": {
+      "event_id": "rev-003",
+      "evidence_refs": [
+        "ipfs://bafy-invalid-target"
+      ],
+      "expires_at": "2026-05-04T00:00:00Z",
+      "reason_codes": [
+        "UNKNOWN_TARGET_DECISION"
+      ],
+      "review_type": "appeal",
+      "state": "open",
+      "target_decision_event_id": "dec-missing-target"
+    },
+    "operator_action_flags": [
+      "manual_registry_review",
+      "review_appeal"
+    ],
+    "probation_expires_at": null,
+    "reason_codes": [
+      "REVIEW_TARGET_CHECK",
+      "UNKNOWN_TARGET_DECISION",
+      "invalid_review_target",
+      "open_appeal"
+    ],
+    "source_event_counts": {
+      "decision_events": 1,
+      "review_events": 1
+    },
+    "state_flags": [
+      "invalid_review_target",
+      "open_appeal"
+    ],
+    "validator_id": "val-invalid-review-001"
+  },
+  "val-maintain-001": {
+    "active_status": "active",
+    "authorized_override": null,
+    "evidence_refs": [
+      "ipfs://bafy-maintain-slo"
+    ],
+    "latest_decision": {
+      "decision": "maintain",
+      "event_id": "dec-003",
+      "occurred_at": "2026-04-26T09:00:00Z",
+      "reason_codes": [
+        "NO_STATUS_CHANGE",
+        "SLO_WITHIN_BAND"
+      ]
+    },
+    "open_appeal": null,
+    "operator_action_flags": [],
+    "probation_expires_at": null,
+    "reason_codes": [
+      "NO_STATUS_CHANGE",
+      "SLO_WITHIN_BAND"
+    ],
+    "source_event_counts": {
+      "decision_events": 1,
+      "review_events": 0
+    },
+    "state_flags": [],
+    "validator_id": "val-maintain-001"
+  },
+  "val-manual-missing-001": {
+    "active_status": "manual_review",
+    "authorized_override": null,
+    "evidence_refs": [],
+    "latest_decision": {
+      "decision": "manual_review",
+      "event_id": "dec-006",
+      "occurred_at": "2026-04-27T10:00:00Z",
+      "reason_codes": [
+        "EVIDENCE_REQUIRED",
+        "MANUAL_REVIEW_REQUESTED"
+      ]
+    },
+    "open_appeal": null,
+    "operator_action_flags": [
+      "attach_evidence",
+      "request_missing_evidence"
+    ],
+    "probation_expires_at": null,
+    "reason_codes": [
+      "EVIDENCE_REQUIRED",
+      "MANUAL_REVIEW_REQUESTED",
+      "missing_evidence"
+    ],
+    "source_event_counts": {
+      "decision_events": 1,
+      "review_events": 0
+    },
+    "state_flags": [
+      "missing_evidence"
+    ],
+    "validator_id": "val-manual-missing-001"
+  },
+  "val-probation-override-001": {
+    "active_status": "probation",
+    "authorized_override": {
+      "event_id": "rev-002",
+      "evidence_refs": [
+        "ipfs://bafy-probation-override"
+      ],
+      "expires_at": "2026-05-01T00:00:00Z",
+      "reason_codes": [
+        "OVERRIDE_AUTHORIZED",
+        "REGIONAL_OUTAGE_ACCEPTED"
+      ],
+      "review_type": "override",
+      "state": "authorized",
+      "target_decision_event_id": "dec-005"
+    },
+    "evidence_refs": [
+      "ipfs://bafy-probation-window"
+    ],
+    "latest_decision": {
+      "decision": "probation",
+      "event_id": "dec-005",
+      "occurred_at": "2026-04-24T13:00:00Z",
+      "reason_codes": [
+        "MISSED_CHECKPOINT_WINDOW",
+        "PROBATION_REQUIRED"
+      ]
+    },
+    "open_appeal": null,
+    "operator_action_flags": [
+      "apply_override_review",
+      "schedule_followup_review"
+    ],
+    "probation_expires_at": "2026-05-08T00:00:00Z",
+    "reason_codes": [
+      "MISSED_CHECKPOINT_WINDOW",
+      "PROBATION_REQUIRED",
+      "OVERRIDE_AUTHORIZED",
+      "REGIONAL_OUTAGE_ACCEPTED",
+      "authorized_override"
+    ],
+    "source_event_counts": {
+      "decision_events": 1,
+      "review_events": 1
+    },
+    "state_flags": [
+      "authorized_override"
+    ],
+    "validator_id": "val-probation-override-001"
+  },
+  "val-promote-001": {
+    "active_status": "active",
+    "authorized_override": null,
+    "evidence_refs": [
+      "ipfs://bafy-promote-final",
+      "sha256:promote-summary"
+    ],
+    "latest_decision": {
+      "decision": "promote",
+      "event_id": "dec-002",
+      "occurred_at": "2026-04-26T12:00:00Z",
+      "reason_codes": [
+        "SLO_RECOVERY_CONFIRMED",
+        "EVIDENCE_COMPLETE"
+      ]
+    },
+    "open_appeal": null,
+    "operator_action_flags": [
+      "publish_registry_update"
+    ],
+    "probation_expires_at": null,
+    "reason_codes": [
+      "SLO_RECOVERY_CONFIRMED",
+      "EVIDENCE_COMPLETE"
+    ],
+    "source_event_counts": {
+      "decision_events": 2,
+      "review_events": 0
+    },
+    "state_flags": [],
+    "validator_id": "val-promote-001"
+  },
+  "val-watchlist-appeal-001": {
+    "active_status": "watchlist",
+    "authorized_override": null,
+    "evidence_refs": [
+      "ipfs://bafy-watchlist-latency"
+    ],
+    "latest_decision": {
+      "decision": "watchlist",
+      "event_id": "dec-004",
+      "occurred_at": "2026-04-25T08:30:00Z",
+      "reason_codes": [
+        "LATENCY_VARIANCE",
+        "PEER_REVIEW_REQUESTED"
+      ]
+    },
+    "open_appeal": {
+      "event_id": "rev-001",
+      "evidence_refs": [
+        "ipfs://bafy-watchlist-appeal"
+      ],
+      "expires_at": "2026-05-02T00:00:00Z",
+      "reason_codes": [
+        "APPEAL_OPEN",
+        "OPERATOR_EVIDENCE_PENDING"
+      ],
+      "review_type": "appeal",
+      "state": "open",
+      "target_decision_event_id": "dec-004"
+    },
+    "operator_action_flags": [
+      "monitor_next_epoch",
+      "review_appeal"
+    ],
+    "probation_expires_at": null,
+    "reason_codes": [
+      "LATENCY_VARIANCE",
+      "PEER_REVIEW_REQUESTED",
+      "APPEAL_OPEN",
+      "OPERATOR_EVIDENCE_PENDING",
+      "open_appeal"
+    ],
+    "source_event_counts": {
+      "decision_events": 1,
+      "review_events": 1
+    },
+    "state_flags": [
+      "open_appeal"
+    ],
+    "validator_id": "val-watchlist-appeal-001"
+  }
+}
